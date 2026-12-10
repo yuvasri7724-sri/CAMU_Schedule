@@ -1,5 +1,7 @@
 # Ex08 CAMU Schedule using Bootstrap
 ## Date:
+### Reg:26013647
+## Name:G.Yuvasri
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -139,7 +141,7 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
-![alt text](image.png)
+![alt text](<Screenshot 2026-12-10 120940.png>)
 
 
 ## RESULT:
